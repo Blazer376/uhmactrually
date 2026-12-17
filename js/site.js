@@ -2,7 +2,7 @@ const SITE = {
   logo: "img/logo.png",
   name: "Uhm, Actrually",
   tagline: "Practice English speaking with AI, from our group's own experience.",
-  group: "Group A, Interactional and Institutional Conversation, Universitas Airlangga",
+  group: "Group 1, Interactional and Institutional Conversation, Universitas Airlangga",
   pages: [["index.html","Home"],["practice.html","Practice"],["experiences.html","Experiences"],
     ["tips.html","Speaking tips"],["tutorials.html","Tutorials"],["reflection.html","Reflection"]]
 };
